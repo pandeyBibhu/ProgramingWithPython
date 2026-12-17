@@ -1,0 +1,11 @@
+mytuple=(10,20,30,15,5,60,70,80,90)
+print("length of tuple is ::",mytuple.__len__()," ",len(mytuple))
+print("Maximum value in tuple::",max(mytuple))
+print("Minimum is tuple::",min(mytuple))
+print("sum of tuples numbers::",sum(mytuple))
+print("Sorted tuple::",tuple(sorted(mytuple)))
+print("Convert to iterable tuple::",tuple(list(mytuple)))
+print("Any- if any value is truth ::",any(mytuple))
+print("All-if any of value is truth::",all(mytuple))
+print("Reversed:::",tuple(reversed(mytuple)))
+
